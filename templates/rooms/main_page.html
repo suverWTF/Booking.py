@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+{% block content %}
+    <form method="post" action="{% url 'main_page' %}">
+        {% csrf_token %}
+        <label for="start_date">Дата заїзду:</label>
+        <input  type="date" name="start_date" id="start_date" value="{{ start_date }}" min="{now|date:'Y-m-d'}">required>
+
+        <label for="end_date">Дата виїзду:</label>    
+        <input type="date" name="end_date" id= "end_date" value="{{ end_date }}" min="{now|date:'Y-m-d'}">required>
+
+        <label for="copacity">Кількість осіб:</label>
+        <input type="number" name="capacity" id= "copacity" value="capacity" min="1" max="4">
+        
+        <label for="min_price">Ціна від:</label>
+        <input type="number" name="min_price" id= "min_price" value="{{ min_price }}" placeholder="Від" min="1">
+
+        <label for="max_price">Ціна до:</label>
+        <input type="number" name="max_price"  id= "max_price" value="{{ max_price }}" placeholder="До" min="1">
+
+        <button type="submit">Фільтрувати</button>
+    </form>
+
+    <h1>Наші кімнати</h1>
+    {% for room in rooms %}
+        <img src="{{ room.photo.url }}">
+        <h3>Кімната №{{ room.number }} ({{ room.category }})</h3>
+        <p>Місць: {{ room.capacity }}</p>
+        <p>Ціна: {{ room.price }} грн.</p>
+        <p><a href="{% url 'booking' %}? room_id {{ room.id }}& start_date = {{ start_date }}&end_date= {{ end_date}} ">Забронювати</a></p>
+        <hr>
+    {% endfor %}
+{% endblock %}

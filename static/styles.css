@@ -1,0 +1,111 @@
+
+body {
+    background: linear-gradient(135deg, #000000 0%, #1a0033 50%, #000000 100%);
+    color: #e0e0e0;
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: #bb86fc;
+    text-shadow: 0 0 10px #bb86fc;
+}
+
+a {
+    color: #bb86fc;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #9d4edd;
+    text-shadow: 0 0 5px #9d4edd;
+}
+
+button, input[type="submit"] {
+    background: linear-gradient(45deg, #6a0dad, #bb86fc);
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(187, 134, 252, 0.3);
+}
+
+button:hover, input[type="submit"]:hover {
+    background: linear-gradient(45deg, #bb86fc, #6a0dad);
+    box-shadow: 0 6px 20px rgba(187, 134, 252, 0.5);
+    transform: translateY(-2px);
+}
+
+input[type="text"], input[type="password"], input[type="email"], input[type="date"], input[type="number"] {
+    background-color: #2a2a2a;
+    color: #e0e0e0;
+    border: 1px solid #bb86fc;
+    padding: 8px;
+    border-radius: 3px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+input[type="text"]:focus, input[type="password"]:focus, input[type="email"]:focus, input[type="date"]:focus, input[type="number"]:focus {
+    outline: none;
+    border-color: #9d4edd;
+    box-shadow: 0 0 5px #bb86fc;
+}
+
+.room-card {
+    background-color: #1a1a1a;
+    border: 1px solid #bb86fc;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 10px 0;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.room-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(187, 134, 252, 0.3);
+}
+
+.room-card img {
+    max-width: 100%;
+    border-radius: 5px;
+    border: 2px solid #bb86fc;
+}
+
+.form-container {
+    background-color: #1a1a1a;
+    border: 1px solid #bb86fc;
+    border-radius: 10px;
+    padding: 20px;
+    max-width: 600px;
+    margin: 20px auto;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+.navigation {
+    background-color: #000000;
+    padding: 10px 0;
+    border-bottom: 2px solid #bb86fc;
+}
+
+.navigation a {
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+.footer {
+    background-color: #000000;
+    color: #bb86fc;
+    text-align: center;
+    padding: 10px 0;
+    border-top: 2px solid #bb86fc;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}

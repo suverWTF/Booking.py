@@ -1,0 +1,27 @@
+<nav>
+    <a href="{% url 'main_page' %}">Booking</a>
+    <ul>
+        <li>
+            <a href="#">Пошук номера</a>
+        </li>
+        <li>
+            <a href="{% url 'rooms' %}">Наші кімнати</a>
+        </li>
+        <li>
+            <a href="#">Про нас</a>
+        </li>
+
+        {% if user.is_authenticated %}
+            <li>
+                <a href="#">Мої бронювання</a>
+            </li>
+            <li>
+                <a href="{% url 'logout'%}">Вийти</a>
+            </li>
+        {% else %}
+            <li>
+                <a href="#">Увійти</a>
+            </li>
+        {% endif %}
+    </ul>
+</nav>
